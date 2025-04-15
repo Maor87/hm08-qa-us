@@ -1,4 +1,4 @@
-# Urban Routes Test Automation Project
+# Urban Routes Test Automation Project (TripleTen Bootcamp Project)
 
 ## Description
 This project focuses on automating the end-to-end testing of the Urban Routes web application. The goal is to ensure that key functionalities such as ordering a taxi, entering addresses, filling in phone numbers, and interacting with various UI elements work as expected.
