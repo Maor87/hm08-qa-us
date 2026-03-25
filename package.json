@@ -24,10 +24,10 @@
     "eslint": "^8.38.0",
     "eslint-plugin-mocha": "^10.1.0",
     "eslint-plugin-wdio": "^8.0.14",
-    "geckodriver": "^3.2.0",
+    "geckodriver": "^6.1.0",
     "wdio-chromedriver-service": "^8.1.1",
     "wdio-eslinter-service": "^0.0.4",
-    "wdio-geckodriver-service": "^4.1.1",
+    "wdio-geckodriver-service": "^5.0.2",
     "wdio-intercept-service": "4.0.0"
   }
 }
